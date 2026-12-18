@@ -1,4 +1,4 @@
-// S12/S14 flow against the real API. Run: KV_E2E_API=http://localhost:3200/v1 npm test -w @kv/admin
+// S12/S14 flow against the real API. Run: KV_E2E_API=http://localhost:3200/v1 pnpm --filter @kv/admin test
 import { describe, expect, test } from 'vitest';
 import { createApi, unwrap } from '@kv/api-client';
 

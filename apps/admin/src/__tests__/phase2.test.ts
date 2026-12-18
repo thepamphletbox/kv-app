@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, test } from 'vitest';
 import { addScorer, canRequestContact, contactLabel, NEXT, buildCompetition, canGenerate, confirmedCount, emptyFilters, emptyForm, parseIds, resolveBody, selectorQuery } from '../lib/phase2';
 import { allowedHrefs, canUseConsole, landingFor } from '../lib/auth';
 

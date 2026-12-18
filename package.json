@@ -1,22 +1,21 @@
 {
   "name": "whistleup-frontend",
   "private": true,
-  "workspaces": [
-    "apps/*",
-    "packages/*",
-    "e2e"
-  ],
   "scripts": {
-    "gen:api": "npm run gen -w @kv/api-client",
-    "gen:theme": "npm run gen -w @kv/theme",
+    "preinstall": "sh -c 'rm -f package-lock.json yarn.lock; case \"$npm_config_user_agent\" in pnpm/*) ;; *) echo \"Use pnpm instead\" >&2; exit 1 ;; esac'",
+    "gen:api": "pnpm --filter @kv/api-client gen",
+    "gen:theme": "pnpm --filter @kv/theme gen",
     "mock": "prism mock ../kv-kit/spec/api/openapi.yaml -p 4010",
-    "test": "npm test --workspaces --if-present",
-    "typecheck": "npm run typecheck --workspaces --if-present"
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r --if-present typecheck"
   },
   "devDependencies": {
     "@stoplight/prism-cli": "^5.16.0",
     "typescript": "~5.9.2",
     "vite": "^8.4.1"
   },
-  "packageManager": "yarn@1.22.22+sha1.ac34549e6aa8e7ead463a7407e1c7390f61a6610"
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=24.22.1 <25"
+  }
 }

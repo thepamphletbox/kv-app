@@ -1,4 +1,4 @@
-// Auth -> S01 role -> S02 sports against the real API. Run: KV_E2E_API=http://localhost:3200/v1 npm test -w @kv/admin
+// Auth -> S01 role -> S02 sports against the real API. Run: KV_E2E_API=http://localhost:3200/v1 pnpm --filter @kv/admin test
 import { describe, expect, test } from 'vitest';
 import { createApi, unwrap } from '@kv/api-client';
 
