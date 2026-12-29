@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { RefreshControl, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { colors } from '@kv/theme';
+import { colors } from '@whistleup/theme';
 
 /** Page chrome: bg colour, 16px gutters, optional sticky footer (CTA bar) and pull-to-refresh. */
 export function Screen({ children, footer, onRefresh, refreshing, scroll = true }: { children: ReactNode; footer?: ReactNode; onRefresh?: () => void; refreshing?: boolean; scroll?: boolean }) {

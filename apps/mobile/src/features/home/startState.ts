@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 export type StartState = { stage: 0 | 1 | 2 | 3; pct: number; steps: { key: 'profile' | 'venue' | 'batch' | 'verify'; done: boolean; href: string }[] };
 /** Pure: derive verification stage (0 draft, 1 submitted, 2 verified, 3 live with batches) and checklist from coach data. */

@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { unwrap } from '@kv/api-client';
+import { unwrap } from '@whistleup/api-client';
 import { api } from '../lib/api';
 
 /** CC-34 teams. My teams, or other teams of the sport matching a name (2+ letters) to pick an opponent. */

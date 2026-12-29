@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { errorMessage } from '@kv/i18n';
+import { errorMessage } from '@whistleup/i18n';
 import { Screen } from '../../src/components/Screen';
 import { AgeQuestion } from '../../src/features/onboarding/AgeQuestion';
 import { useAgeCheck } from '../../src/api/teen';

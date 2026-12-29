@@ -1,4 +1,4 @@
-import { initI18n } from '@kv/i18n';
+import { initI18n } from '@whistleup/i18n';
 initI18n('en');
 jest.mock('react-native-safe-area-context', () => {
   const actual = jest.requireActual('react-native-safe-area-context');

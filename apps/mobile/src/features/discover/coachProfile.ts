@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 /** The batch a coach-profile "Enrol now" should open: first with seats, else first (waitlist). */
 export function enrolTarget(batches: Schemas['Batch'][]): Schemas['Batch'] | undefined {

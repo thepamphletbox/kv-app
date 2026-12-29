@@ -17,7 +17,7 @@ export function Field({ label, error, ...p }: InputHTMLAttributes<HTMLInputEleme
   );
 }
 
-/* ---- D-100L language for the console (FE-111): same tokens as mobile @kv/ui, sized for desktop. ---- */
+/* ---- D-100L language for the console (FE-111): same tokens as mobile @whistleup/ui, sized for desktop. ---- */
 
 /** 'TABLE_TENNIS' -> 'Table tennis'. Never show a raw code (sport, status, kind) in the console. */
 export const humanize = (code?: string | null) => { if (!code) return ''; const s = code.toLowerCase().replace(/_/g, ' '); return s.charAt(0).toUpperCase() + s.slice(1); };

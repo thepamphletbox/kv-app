@@ -2,12 +2,12 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Button, Field, Icon, Text, LogoMark } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Button, Field, Icon, Text, LogoMark } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { useSendOtp } from '../../src/api/hooks';
 import { errorCode } from '../../src/lib/api';
-import { errorMessage } from '@kv/i18n';
+import { errorMessage } from '@whistleup/i18n';
 import { PHONE_RE } from '../../src/lib/validation';
 
 

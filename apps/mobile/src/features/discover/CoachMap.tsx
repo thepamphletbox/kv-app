@@ -1,8 +1,8 @@
 import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors, radius } from '@kv/theme';
-import { Icon, Text } from '@kv/ui';
-import type { Schemas } from '@kv/api-client';
+import { colors, radius } from '@whistleup/theme';
+import { Icon, Text } from '@whistleup/ui';
+import type { Schemas } from '@whistleup/api-client';
 
 /** Web fallback (react-native-maps is native only): pins as a selectable list. */
 export function CoachMap({ items, onSelect }: { items: Schemas['CoachCard'][]; center: { lat: number; lng: number }; onSelect: (coachId: string) => void }) {

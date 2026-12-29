@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Button, Card, Icon, Text, type IconName } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Button, Card, Icon, Text, type IconName } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { useOnboarding, type PickedRole } from '../../src/store/onboarding';
 

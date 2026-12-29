@@ -1,7 +1,7 @@
 import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Text } from '@whistleup/ui';
 import { BACK_ROW, FRONT_ROW, type Lineup } from './lineup';
 import { sportColor } from '../../lib/sport';
 

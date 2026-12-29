@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import { BottomSheet, Button, Card, Field, Skeleton, Text, formatINR, toast } from '@kv/ui';
-import type { Schemas } from '@kv/api-client';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { BottomSheet, Button, Card, Field, Skeleton, Text, formatINR, toast } from '@whistleup/ui';
+import type { Schemas } from '@whistleup/api-client';
 import { useAcademyBatches, useAcademyInvites, useAcademyStudents, useAcademyVenues, useAcademyEarnings, useCreateAcademy, useInviteCoach, useMyAcademy, useRemoveCoach, thisMonthIst, validPhone } from '../../api/academy';
 import { useMe } from '../../api/hooks';
 import { errorCode } from '../../lib/api';

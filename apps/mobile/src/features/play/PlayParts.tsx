@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from 'react';
 import { Pressable, ScrollView, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import type { Schemas } from '@kv/api-client';
+import { colors } from '@whistleup/theme';
+import type { Schemas } from '@whistleup/api-client';
 import { MatchScoreCard } from './MatchScoreCard';
-import { Avatar, BottomSheet, Button, Card, Chip, Field, HeroCard, Icon, Pill, SegmentedControl, Skeleton, Text } from '@kv/ui';
+import { Avatar, BottomSheet, Button, Card, Chip, Field, HeroCard, Icon, Pill, SegmentedControl, Skeleton, Text } from '@whistleup/ui';
 import { lookupUserByPhone, useMatchPlayerSearch, useRecentOpponents } from '../../api/matches';
 import { visibilityIcon, visibilityOf, classifyQuery, COLS, gamesLabel, isMoment, phone10, playerIdFromQr, ROWS, sideName, statusTone, validPhone, type Match, type Pick1 } from './util';
 

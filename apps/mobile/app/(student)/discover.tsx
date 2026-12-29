@@ -3,9 +3,9 @@ import { FlatList, Pressable, RefreshControl, ScrollView, View } from 'react-nat
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { colors, radius } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import { BottomSheet, Chip, CoachCard, EmptyState, ErrorState, Icon, Skeleton, SportChip, Text, toast, Button } from '@kv/ui';
+import { colors, radius } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { BottomSheet, Chip, CoachCard, EmptyState, ErrorState, Icon, Skeleton, SportChip, Text, toast, Button } from '@whistleup/ui';
 import { useCities, useMe, useRequestSport, useSports } from '../../src/api/hooks';
 import { defaultFilters, useSearchCoaches, type SearchFilters } from '../../src/api/discovery';
 import { FiltersSheet } from '../../src/features/discover/FiltersSheet';
@@ -116,7 +116,7 @@ export default function Discover() {
 }
 
 import { TextInput } from 'react-native';
-import { fonts } from '@kv/theme';
+import { fonts } from '@whistleup/theme';
 function InputLike({ value, onChange, placeholder }: { value: string; onChange: (v: string) => void; placeholder: string }) {
   return <TextInput value={value} onChangeText={onChange} placeholder={placeholder} placeholderTextColor={colors.muted} accessibilityLabel={placeholder} maxFontSizeMultiplier={1.3} style={{ flex: 1, fontFamily: fonts[500], fontSize: 14, color: colors.ink, minHeight: 44 }} />;
 }

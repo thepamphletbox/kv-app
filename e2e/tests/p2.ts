@@ -27,12 +27,12 @@ export const ADMIN_URL = process.env.ADMIN_URL ?? 'http://localhost:3100';
 /** A signed-in mobile page for one user. */
 export async function mobilePage(browser: Browser, t: Tk, path = '/home'): Promise<Page> {
   const ctx = await browser.newContext({ baseURL: MOBILE_URL, viewport: { width: 390, height: 844 } });
-  await ctx.addInitScript((x) => localStorage.setItem('kv.tokens', JSON.stringify(x)), t);
+  await ctx.addInitScript((x) => localStorage.setItem('whistleup.tokens', JSON.stringify(x)), t);
   const page = await ctx.newPage(); await page.goto(path); await page.waitForTimeout(1500); return page;
 }
 export async function adminPage(browser: Browser, t: Tk, path = '/tournaments'): Promise<Page> {
   const ctx = await browser.newContext({ baseURL: ADMIN_URL, viewport: { width: 1280, height: 800 } });
-  await ctx.addInitScript((x) => localStorage.setItem('kv.admin.tokens', JSON.stringify(x)), t);
+  await ctx.addInitScript((x) => localStorage.setItem('whistleup.admin.tokens', JSON.stringify(x)), t);
   const page = await ctx.newPage(); await page.goto(path); return page;
 }
 export const meOf = (t: Tk) => call(t, 'GET', '/me');

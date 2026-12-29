@@ -5,10 +5,10 @@ import { useTranslation } from 'react-i18next';
 import { Controller, useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import type { Schemas } from '@kv/api-client';
-import { Avatar, Chip, Field, Text, toast } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import type { Schemas } from '@whistleup/api-client';
+import { Avatar, Chip, Field, Text, toast } from '@whistleup/ui';
 import { useSaveProfile } from '../../api/coach';
 import { errorCode } from '../../lib/api';
 import { pickImage, uploadFile, validateFile } from '../../lib/upload';
@@ -49,7 +49,7 @@ export function StepBasics({ self }: { self: Schemas['CoachSelf'] | null }) {
   return (
     <WizardShell step={1} pct={self?.completenessPct} onNext={() => void submit()} nextLoading={save.isPending} nextDisabled={!photoUri}>
       <Pressable onPress={choosePhoto} accessibilityRole="button" accessibilityLabel={photoUri ? t('coach.basics.changePhoto') : t('coach.basics.photo')} style={{ alignItems: 'center', gap: 8, minHeight: 44 }}>
-        {photoUri ? <Image source={{ uri: photoUri }} style={{ width: 72, height: 72, borderRadius: 36 }} /> : <Avatar name={self?.displayName || 'KV'} size="xl" />}
+        {photoUri ? <Image source={{ uri: photoUri }} style={{ width: 72, height: 72, borderRadius: 36 }} /> : <Avatar name={self?.displayName || 'WU'} size="xl" />}
         <Text variant="sm" weight={700} color={colors.primary}>{photoUri ? t('coach.basics.changePhoto') : t('coach.basics.photo')}</Text>
       </Pressable>
       <Controller control={control} name="displayName" render={({ field }) => <Field label={t('coach.basics.name')} value={field.value} onChangeText={field.onChange} maxLength={60} error={errors.displayName ? t('errors.VALIDATION_FAILED') : undefined} />} />

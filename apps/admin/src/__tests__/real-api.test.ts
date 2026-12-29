@@ -1,8 +1,8 @@
-// Auth -> S01 role -> S02 sports against the real API. Run: KV_E2E_API=http://localhost:3200/v1 pnpm --filter @kv/admin test
+// Auth -> S01 role -> S02 sports against the real API. Run: WHISTLEUP_E2E_API=http://localhost:3200/v1 pnpm --filter @whistleup/admin test
 import { describe, expect, test } from 'vitest';
-import { createApi, unwrap } from '@kv/api-client';
+import { createApi, unwrap } from '@whistleup/api-client';
 
-const base = process.env.KV_E2E_API;
+const base = process.env.WHISTLEUP_E2E_API;
 const d = base ? describe : describe.skip;
 d('real API: auth -> role -> sports', () => {
   test('new student onboarding', async () => {

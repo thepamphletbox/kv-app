@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { errorMessage } from '@kv/i18n';
-import { Button, Field, SegmentedControl, Text, toast } from '@kv/ui';
-import { colors } from '@kv/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { Button, Field, SegmentedControl, Text, toast } from '@whistleup/ui';
+import { colors } from '@whistleup/theme';
 import { useMe, useSports } from '../../src/api/hooks';
 import { WhichSport, useWhichSport } from '../../src/features/play/WhichSport';
 import { Screen } from '../../src/components/Screen';

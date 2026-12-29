@@ -1,5 +1,5 @@
 import { useInfiniteQuery } from '@tanstack/react-query';
-import { unwrap } from '@kv/api-client';
+import { unwrap } from '@whistleup/api-client';
 import { api } from '../lib/api';
 import { buildLeaderboardQuery, type Sel } from '../features/rankings/util';
 

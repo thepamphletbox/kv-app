@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 // Derived from spec/seed/sports.json; city counts from screens.html S02
 export const sportsFixture: Schemas['Sport'][] = [
  {

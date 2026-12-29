@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 import { istDate } from '../../lib/time';
 
 export type Eligibility = { minAge?: number; maxAge?: number; gender?: Schemas['BatchGender'] };

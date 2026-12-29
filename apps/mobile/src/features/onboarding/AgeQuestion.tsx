@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Button, Card, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Button, Card, Text } from '@whistleup/ui';
 
 export type AgeResult = 'adult' | 'teen';
 /** "Are you 18 or older?" -> No -> "Are you 13 or older?" (under 13 stops: parent-managed). */

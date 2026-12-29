@@ -32,4 +32,4 @@ jobs:
       # Unit tests only (jest in apps/mobile, vitest in apps/admin). The e2e
       # workspace's `test` is Playwright against a running kv-api, so it is
       # filtered out here; `pnpm test` locally still runs it.
-      - run: pnpm -r --if-present --filter '!@kv/e2e' test
+      - run: pnpm -r --if-present --filter '!@whistleup/e2e' test

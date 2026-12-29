@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { EmptyState } from '@kv/ui';
+import { EmptyState } from '@whistleup/ui';
 import { Screen } from './Screen';
 
 /** Stand-in for tabs built in later tickets. */

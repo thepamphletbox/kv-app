@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 export type View = 'TRAINING' | 'PLAYING';
 type MeLike = Pick<Schemas['Me'], 'personas' | 'playedSports' | 'players'> | null | undefined;

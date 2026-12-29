@@ -1,6 +1,6 @@
 import { Redirect, useLocalSearchParams } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { ErrorState, Skeleton } from '@kv/ui';
+import { ErrorState, Skeleton } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { useCoachSelf } from '../../src/api/coach';
 import { StepBasics } from '../../src/features/coach/StepBasics';

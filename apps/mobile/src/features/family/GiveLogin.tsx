@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import { BottomSheet, Button, Field, Text, toast } from '@kv/ui';
-import type { Schemas } from '@kv/api-client';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { BottomSheet, Button, Field, Text, toast } from '@whistleup/ui';
+import type { Schemas } from '@whistleup/api-client';
 import { useGiveLogin } from '../../api/teen';
 import { errorCode } from '../../lib/api';
 import { PHONE_RE } from '../../lib/validation';

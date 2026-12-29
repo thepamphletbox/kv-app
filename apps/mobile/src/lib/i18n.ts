@@ -1,5 +1,5 @@
 import { getLocales } from 'expo-localization';
-import { initI18n, type Lang } from '@kv/i18n';
+import { initI18n, type Lang } from '@whistleup/i18n';
 
 export function setupI18n() {
   const code = getLocales()[0]?.languageCode;

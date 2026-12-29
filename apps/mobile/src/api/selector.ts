@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { unwrap } from '@kv/api-client';
+import { unwrap } from '@whistleup/api-client';
 import { api } from '../lib/api';
 
 export const useMyContactRequests = (status?: 'PENDING' | 'ACCEPTED' | 'DECLINED') => useQuery({ queryKey: ['contact-requests', status ?? 'all'], queryFn: async () => unwrap(await api.GET('/me/contact-requests', { params: { query: { status } } })) });

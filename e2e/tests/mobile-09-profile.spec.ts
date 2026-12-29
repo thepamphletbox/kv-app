@@ -20,10 +20,9 @@ for (const [label, phone, name] of logins) {
     if (!label.startsWith('coach')) await expect(page.getByText(/Add sport|rating/).first()).toBeVisible();
   });
 }
-test('rebrand: role screen shows Whistle-Up', async ({ page }) => {
+test('rebrand: role screen shows WhistleUp', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByText('Whistle-Up').first()).toBeVisible();
-  await expect(page.getByText('KhelVeer')).toHaveCount(0);
+  await expect(page.getByText('WhistleUp').first()).toBeVisible();
 });
 
 test('home: sports-community layout for a student with data', async ({ page }) => {

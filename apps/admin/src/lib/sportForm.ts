@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 export type SkillRow = { code: string; label: string; optional: boolean };
 export type AttrRow = { code: string; label: string; type: 'ENUM' | 'TEXT' | 'NUMBER'; options: string };

@@ -16,7 +16,7 @@ test('admin: tournaments, disputes, selector approvals', async ({ page }) => {
 
 test('selector workspace: search and shortlist', async ({ page }) => {
   const t = await tokensFor('9000000007');
-  await page.addInitScript((tk) => localStorage.setItem('kv.admin.tokens', JSON.stringify(tk)), t);
+  await page.addInitScript((tk) => localStorage.setItem('whistleup.admin.tokens', JSON.stringify(tk)), t);
   await page.goto('/verification'); await expect(page).toHaveURL(/\/selector/); await expect(page.getByRole('link', { name: /Verification queue/ })).toHaveCount(0);
   await page.getByRole('button', { name: 'Search players' }).click(); await expect(page.getByRole('table', { name: 'Players' })).toBeVisible();
   await expect(page.getByLabel('Contact requests')).toBeVisible();

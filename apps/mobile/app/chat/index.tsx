@@ -1,9 +1,9 @@
 import { Pressable, View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import { Avatar, Card, EmptyState, ErrorState, Icon, Skeleton, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { Avatar, Card, EmptyState, ErrorState, Icon, Skeleton, Text } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { useThreads } from '../../src/api/chat';
 import { errorCode } from '../../src/lib/api';

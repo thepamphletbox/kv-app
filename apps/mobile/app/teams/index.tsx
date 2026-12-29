@@ -1,7 +1,7 @@
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Button, Card, EmptyState, ErrorState, Skeleton, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Button, Card, EmptyState, ErrorState, Skeleton, Text } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { PlayHeader } from '../../src/features/play/Header';
 import { useTeams } from '../../src/api/teams';

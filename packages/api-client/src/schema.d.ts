@@ -9932,10 +9932,13 @@ export interface components {
         PaymentOrder: {
             /** Format: uuid */
             paymentId?: string;
-            /** @example razorpay */
+            /** @example cashfree */
             gateway?: string;
             gatewayOrderId?: string;
-            gatewayKeyId?: string;
+            /** @description Public key for a key-based checkout; null with Cashfree */
+            gatewayKeyId?: string | null;
+            /** @description Cashfree payment_session_id: open Cashfree checkout with it (CC-44) */
+            gatewaySessionId?: string | null;
             amountPaise?: components["schemas"]["Money"];
             /** @constant */
             currency?: "INR";
@@ -10207,7 +10210,7 @@ export interface components {
             event?: string;
             title?: string;
             body?: string;
-            /** @example khelveer://sessions/123 */
+            /** @example whistleup://sessions/123 */
             deepLink?: string | null;
             /** Format: date-time */
             readAt?: string | null;

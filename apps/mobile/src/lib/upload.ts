@@ -1,4 +1,4 @@
-import { unwrap } from '@kv/api-client';
+import { unwrap } from '@whistleup/api-client';
 import { api } from './api';
 import { DEV_TOOLS, USE_FIXTURES } from './config';
 

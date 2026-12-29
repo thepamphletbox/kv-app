@@ -2,12 +2,12 @@ import { useEffect, useState } from 'react';
 import { Linking, View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
+import { colors } from '@whistleup/theme';
 import { useIsTeen } from '../../src/api/teen';
 
-import { errorMessage } from '@kv/i18n';
-import type { Schemas } from '@kv/api-client';
-import { Button, Card, ErrorState, formatINR, SegmentedControl, Skeleton, Text } from '@kv/ui';
+import { errorMessage } from '@whistleup/i18n';
+import type { Schemas } from '@whistleup/api-client';
+import { Button, Card, ErrorState, formatINR, SegmentedControl, Skeleton, Text } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { PlayerSwitcher } from '../../src/components/PlayerSwitcher';
 import { useHome } from '../../src/api/sessions';

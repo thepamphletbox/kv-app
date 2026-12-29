@@ -3,8 +3,8 @@
   "private": true,
   "scripts": {
     "preinstall": "sh -c 'rm -f package-lock.json yarn.lock; case \"$npm_config_user_agent\" in pnpm/*) ;; *) echo \"Use pnpm instead\" >&2; exit 1 ;; esac'",
-    "gen:api": "pnpm --filter @kv/api-client gen",
-    "gen:theme": "pnpm --filter @kv/theme gen",
+    "gen:api": "pnpm --filter @whistleup/api-client gen",
+    "gen:theme": "pnpm --filter @whistleup/theme gen",
     "mock": "prism mock ../kv-kit/spec/api/openapi.yaml -p 4010",
     "test": "pnpm -r --if-present test",
     "typecheck": "pnpm -r --if-present typecheck"

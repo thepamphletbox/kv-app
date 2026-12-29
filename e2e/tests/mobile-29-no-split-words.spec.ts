@@ -17,7 +17,7 @@ async function split(p: Page): Promise<string[]> {
 for (const width of [360, 390]) {
   test(`no word split across lines at ${width}px`, async ({ browser }) => {
     test.setTimeout(240000); const t = await tk('9000000001');
-    const ctx = await browser.newContext({ baseURL: MOBILE_URL, viewport: { width, height: 844 } }); await ctx.addInitScript((x) => localStorage.setItem('kv.tokens', JSON.stringify(x)), t);
+    const ctx = await browser.newContext({ baseURL: MOBILE_URL, viewport: { width, height: 844 } }); await ctx.addInitScript((x) => localStorage.setItem('whistleup.tokens', JSON.stringify(x)), t);
     const p = await ctx.newPage(); await p.goto('/home'); await p.waitForTimeout(2500); const bad: string[] = [];
     for (const [n, act] of [['home', async () => undefined], ['Play', () => p.getByRole('tab', { name: /^Play$/ }).last().click()], ['Discover', () => p.getByRole('tab', { name: /^Discover$/ }).last().click()], ['Rankings', () => p.getByRole('tab', { name: /^Rankings$/ }).last().click()], ['Profile', () => p.getByRole('tab', { name: /^Profile$/ }).last().click()]] as const) {
       await act(); await p.waitForTimeout(1800); for (const w of await split(p)) bad.push(`${n}: ${w}`);

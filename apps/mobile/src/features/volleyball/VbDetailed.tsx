@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { BottomSheet, Button, Chip, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { BottomSheet, Button, Chip, Text } from '@whistleup/ui';
 import { POS_SHORT, VB_ACTIONS, QUALITIES, actionBody, chainCredit, chainLabel, pickable, type PlayPos, type Quality, type TouchType, type VbLive, type VbSlot } from './scoring';
 
 type Props = { slots: VbSlot[]; vb?: VbLive; teamNames: [string, string]; busy: boolean; onRally: (body: Record<string, unknown>, done: () => void) => void; onTouch: (type: TouchType, slotNo: number) => void };

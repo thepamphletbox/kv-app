@@ -1,6 +1,6 @@
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { Field } from '@kv/ui';
+import { Field } from '@whistleup/ui';
 
 export type LatLng = { lat: number; lng: number };
 /** Web fallback (react-native-maps is native only): numeric lat/lng fields. */

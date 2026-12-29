@@ -4,7 +4,7 @@ import { defineConfig } from '@playwright/test';
  * Runnable E2E gate (D-36): expo web export + admin console against the real API on :3200.
  * Prereqs: API running (seed:ref, seed:admin), `pnpm build:mobile`, `pnpm build:admin` (from e2e/).
  */
-export const API = process.env.KV_API ?? 'http://localhost:3200/v1';
+export const API = process.env.WHISTLEUP_API ?? 'http://localhost:3200/v1';
 export default defineConfig({
   testDir: './tests', timeout: 120_000, expect: { timeout: 15_000 }, workers: 1, retries: 0, reporter: [['list']],
   use: { channel: 'chrome', headless: true, trace: 'retain-on-failure', screenshot: 'only-on-failure' },
@@ -15,6 +15,6 @@ export default defineConfig({
   ],
   webServer: [
     { command: 'pnpm dlx serve -s .mobile-web -l 4330', url: 'http://localhost:4330', reuseExistingServer: true, timeout: 60_000 },
-    { command: 'pnpm --filter @kv/admin start', url: 'http://localhost:3100/login', reuseExistingServer: true, timeout: 90_000, cwd: '..' },
+    { command: 'pnpm --filter @whistleup/admin start', url: 'http://localhost:3100/login', reuseExistingServer: true, timeout: 90_000, cwd: '..' },
   ],
 });

@@ -1,7 +1,7 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { track } from '../lib/analytics';
-import { unwrap } from '@kv/api-client';
-import type { Schemas } from '@kv/api-client';
+import { unwrap } from '@whistleup/api-client';
+import type { Schemas } from '@whistleup/api-client';
 import { api } from '../lib/api';
 
 export const REVIEW_TAGS = ['PUNCTUAL', 'TECHNICAL', 'MOTIVATING', 'SAFE', 'GOOD_WITH_KIDS', 'VALUE_FOR_MONEY'] as const;

@@ -1,9 +1,9 @@
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import { Button, Card, EmptyState, ErrorState, Icon, IconChip, PageTitle, Pill, Skeleton, Text, formatINR, sportIcon } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { Button, Card, EmptyState, ErrorState, Icon, IconChip, PageTitle, Pill, Skeleton, Text, formatINR, sportIcon } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { useCoachBatches } from '../../src/api/schedule';
 import { errorCode } from '../../src/lib/api';

@@ -1,8 +1,8 @@
 import { useEffect } from 'react';
 import { Pressable, ScrollView } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Avatar, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Avatar, Text } from '@whistleup/ui';
 import { usePlayers } from '../api/family';
 import { useActivePlayer } from '../store/player';
 

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Animated, View, type ViewStyle } from 'react-native';
-import { colors, radius } from '@kv/theme';
+import { colors, radius } from '@whistleup/theme';
 import { Text } from './Text';
 import { Button } from './Button';
 import { Icon, type IconName } from './Icon';

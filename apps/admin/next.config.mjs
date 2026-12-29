@@ -1,2 +1,2 @@
 /** @type {import('next').NextConfig} */
-export default { transpilePackages: ['@kv/api-client', '@kv/theme', '@kv/i18n'], reactStrictMode: true };
+export default { transpilePackages: ['@whistleup/api-client', '@whistleup/theme', '@whistleup/i18n'], reactStrictMode: true };

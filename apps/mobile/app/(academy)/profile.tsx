@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { router } from 'expo-router';
-import { Button, Text } from '@kv/ui';
+import { Button, Text } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { AccountCard, Settings } from '../../src/features/settings/Settings';
 import { useLogout } from '../../src/api/hooks';

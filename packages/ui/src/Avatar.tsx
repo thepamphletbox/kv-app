@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Image, View } from 'react-native';
-import { colors, size as sz } from '@kv/theme';
+import { colors, size as sz } from '@whistleup/theme';
 import { Text } from './Text';
 import { initials } from './format';
 

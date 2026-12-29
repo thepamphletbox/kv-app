@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { secureStorage } from '../lib/storage';
 
-const KEY = 'kv.tokens';
+const KEY = 'whistleup.tokens';
 export type Tokens = { accessToken: string; refreshToken: string };
 
 type AuthState = {

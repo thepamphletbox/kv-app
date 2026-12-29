@@ -1,6 +1,6 @@
 import { View } from 'react-native';
 import MapView, { Marker } from 'react-native-maps';
-import { colors, radius } from '@kv/theme';
+import { colors, radius } from '@whistleup/theme';
 
 export type LatLng = { lat: number; lng: number };
 /** Native map pin picker (react-native-maps): tap or drag the marker. */

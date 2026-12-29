@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { Logo } from '@/components/Logo';
 import { useRouter } from 'next/navigation';
-import { unwrap } from '@kv/api-client';
+import { unwrap } from '@whistleup/api-client';
 import { api, signIn } from '@/lib/auth';
 import { friendly, t } from '@/lib/messages';
 import { Button, Card, Field } from '@/components/ui';

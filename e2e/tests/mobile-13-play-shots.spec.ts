@@ -10,7 +10,7 @@ const OUT = process.env.SHOTS_DIR ?? 'shots/after';
 type Tk = { accessToken: string; refreshToken: string };
 const get = async (tk: Tk, path: string) => { const r = await fetch(`${API}${path}`, { headers: { authorization: `Bearer ${tk.accessToken}` } }); expect(r.ok, path).toBe(true); return r.json(); };
 async function openAs(page: Page, tk: Tk, path = '/home') {
-  await page.addInitScript((t) => localStorage.setItem('kv.tokens', JSON.stringify(t)), tk);
+  await page.addInitScript((t) => localStorage.setItem('whistleup.tokens', JSON.stringify(t)), tk);
   await page.goto(path); await page.waitForTimeout(2500);
 }
 

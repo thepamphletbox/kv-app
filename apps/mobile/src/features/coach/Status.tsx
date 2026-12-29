@@ -1,9 +1,9 @@
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import type { Schemas } from '@kv/api-client';
-import { Button, Card, EmptyState, Pill, Text, type PillTone } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import type { Schemas } from '@whistleup/api-client';
+import { Button, Card, EmptyState, Pill, Text, type PillTone } from '@whistleup/ui';
 import { Screen } from '../../components/Screen';
 import { sportLabel } from '../../lib/sport';
 

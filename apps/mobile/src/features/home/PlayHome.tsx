@@ -3,9 +3,9 @@ import { useState } from 'react';
 import { Pressable, ScrollView, View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Button, Card, Icon, IconChip, SectionTitle, Text } from '@kv/ui';
-import type { Schemas } from '@kv/api-client';
+import { colors } from '@whistleup/theme';
+import { Button, Card, Icon, IconChip, SectionTitle, Text } from '@whistleup/ui';
+import type { Schemas } from '@whistleup/api-client';
 import { gamesLabel, hoursLeft, sideName, type Match } from '../play/util';
 import { MatchScoreCard } from '../play/MatchScoreCard';
 

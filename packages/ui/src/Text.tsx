@@ -1,5 +1,5 @@
 import { Text as RNText, type TextProps, type TextStyle } from 'react-native';
-import { colors, fonts, fontSize, type FontWeight } from '@kv/theme';
+import { colors, fonts, fontSize, type FontWeight } from '@whistleup/theme';
 
 export type TextVariant = 'display' | 'h1' | 'h2' | 'body' | 'sm' | 'xs' | 'label';
 const variants: Record<TextVariant, { size: number; weight: FontWeight; lh?: number }> = {

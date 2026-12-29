@@ -1,8 +1,8 @@
 import { useState, type ReactNode } from 'react';
 import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { BottomSheet, Button, Card, Chip, Field, Icon, Text, toast } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { BottomSheet, Button, Card, Chip, Field, Icon, Text, toast } from '@whistleup/ui';
 import { PlayerPicker } from '../play/PlayParts';
 import { PLAY_POSITIONS, POS_SHORT } from './scoring';
 import { MAX_BENCH, onSide, type Member, type Role } from './setup';

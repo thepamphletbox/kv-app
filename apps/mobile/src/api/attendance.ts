@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { track } from '../lib/analytics';
-import { unwrap } from '@kv/api-client';
+import { unwrap } from '@whistleup/api-client';
 import { api, errorCode } from '../lib/api';
 import { flush, enqueue, type QueuedAttendance, type SendResult } from '../lib/offlineQueue';
 import { uuid } from '../lib/time';
