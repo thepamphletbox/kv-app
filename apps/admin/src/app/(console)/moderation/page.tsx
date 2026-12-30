@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 import { friendly, t } from '@/lib/messages';
 import { Button, Card, Field, IconChip, PageTitle, Pill, chipClass, humanize } from '@/components/ui';
 import { useAdminReports, useAdminReviews, useCities, useModerateReview, useResolveReport, useSportRequests } from '@/lib/queries';

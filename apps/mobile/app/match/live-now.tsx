@@ -1,7 +1,7 @@
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { errorMessage } from '@kv/i18n';
-import { EmptyState, ErrorState, Skeleton } from '@kv/ui';
+import { errorMessage } from '@whistleup/i18n';
+import { EmptyState, ErrorState, Skeleton } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { PlayHeader } from '../../src/features/play/Header';
 import { MatchCard } from '../../src/features/play/PlayParts';

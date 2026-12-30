@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { errorMessage } from '@kv/i18n';
-import { BottomSheet, Button, Field, Text, toast } from '@kv/ui';
+import { errorMessage } from '@whistleup/i18n';
+import { BottomSheet, Button, Field, Text, toast } from '@whistleup/ui';
 import { useReport } from '../../api/reviews';
 import { errorCode } from '../../lib/api';
 

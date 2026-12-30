@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 import type { Member, Role } from './setup';
 import { POS_SHORT } from './scoring';
 /** VB-FE-05 saved teams (CC-34, D-181): players or guests with a role. Teams hold no phone invites. */

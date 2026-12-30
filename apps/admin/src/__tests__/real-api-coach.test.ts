@@ -1,8 +1,8 @@
-// S12/S14 flow against the real API. Run: KV_E2E_API=http://localhost:3200/v1 npm test -w @kv/admin
+// S12/S14 flow against the real API. Run: WHISTLEUP_E2E_API=http://localhost:3200/v1 pnpm --filter @whistleup/admin test
 import { describe, expect, test } from 'vitest';
-import { createApi, unwrap } from '@kv/api-client';
+import { createApi, unwrap } from '@whistleup/api-client';
 
-const base = process.env.KV_E2E_API;
+const base = process.env.WHISTLEUP_E2E_API;
 (base ? describe : describe.skip)('real API: coach onboarding', () => {
   test('profile -> sport -> venue -> credential -> payout -> kyc -> submit', async () => {
     let tk: { accessToken: string; refreshToken: string } | null = null;

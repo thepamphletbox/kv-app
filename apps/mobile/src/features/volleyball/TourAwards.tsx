@@ -1,7 +1,7 @@
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Card, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Card, Text } from '@whistleup/ui';
 import { AWARD_GLYPH, sortAwards } from '../../api/awards';
 import { useTourAwards } from './tournament';
 

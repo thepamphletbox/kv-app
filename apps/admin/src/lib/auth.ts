@@ -1,9 +1,9 @@
 'use client';
 import { create } from 'zustand';
-import { createApi, unwrap, type Schemas } from '@kv/api-client';
+import { createApi, unwrap, type Schemas } from '@whistleup/api-client';
 
 export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3200/v1';
-const KEY = 'kv.admin.tokens';
+const KEY = 'whistleup.admin.tokens';
 type Tokens = { accessToken: string; refreshToken: string };
 
 function load(): Tokens | null {

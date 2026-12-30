@@ -1,7 +1,7 @@
 import MapView, { Marker } from 'react-native-maps';
 import { View } from 'react-native';
-import { colors, radius } from '@kv/theme';
-import type { Schemas } from '@kv/api-client';
+import { colors, radius } from '@whistleup/theme';
+import type { Schemas } from '@whistleup/api-client';
 
 /** Map view: one pin per venue; tapping a pin selects the coach (card shown by the screen). */
 export function CoachMap({ items, center, onSelect }: { items: Schemas['CoachCard'][]; center: { lat: number; lng: number }; onSelect: (coachId: string) => void }) {

@@ -1,5 +1,5 @@
-import { colors, fonts } from '@kv/theme';
-import { initI18n, errorMessage } from '@kv/i18n';
+import { colors, fonts } from '@whistleup/theme';
+import { initI18n, errorMessage } from '@whistleup/i18n';
 
 test('theme comes from tokens', () => {
   expect(colors.primary).toBe('#1747D1');

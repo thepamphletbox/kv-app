@@ -1,8 +1,8 @@
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Card, Icon, Text, type IconName } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Card, Icon, Text, type IconName } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { useLiveToWatch } from '../../src/api/matches';
 import { useMyPlaySessions } from '../../src/api/playSessions';

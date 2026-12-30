@@ -4,7 +4,7 @@ import { tokensFor } from './helpers';
 // Academy owner on the admin web: signs in, lands on A07 only (no platform admin pages)
 test('academy owner: console shows A07 only, with coaches and earnings', async ({ page }) => {
   const t = await tokensFor('9000000006');
-  await page.addInitScript((tk) => localStorage.setItem('kv.admin.tokens', JSON.stringify(tk)), t);
+  await page.addInitScript((tk) => localStorage.setItem('whistleup.admin.tokens', JSON.stringify(tk)), t);
   await page.goto('/verification');
   await expect(page).toHaveURL(/\/academies/);
   await expect(page.getByTestId('academy-title')).toContainText('Kochi Smash Academy');

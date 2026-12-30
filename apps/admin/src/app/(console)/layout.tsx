@@ -4,7 +4,7 @@ import { Logo } from '@/components/Logo';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
-import { unwrap } from '@kv/api-client';
+import { unwrap } from '@whistleup/api-client';
 import { allowedHrefs, api, canUseConsole, landingFor, signOut, useSession } from '@/lib/auth';
 import { t } from '@/lib/messages';
 import { Button } from '@/components/ui';
@@ -28,7 +28,7 @@ export default function ConsoleLayout({ children }: { children: React.ReactNode 
   return (
     <div className="flex min-h-screen">
       <aside className="w-60 shrink-0 bg-navy p-4 text-white">
-        <div className="mb-6 flex items-center gap-2 text-xl font-extrabold"><Logo size={32} />Whistle-Up</div>
+        <div className="mb-6 flex items-center gap-2 text-xl font-extrabold"><Logo size={32} />WhistleUp</div>
         <nav aria-label="Admin" className="space-y-1">
           {nav.map(([href, key, code]) => (
             <Link key={href} href={href} aria-current={path === href || path.startsWith(`${href}/`) ? 'page' : undefined}

@@ -28,7 +28,7 @@ test('J10 play session end to end', async ({ browser }) => {
   const sd = await call(C.t, 'GET', `/sessions/${sid}`); const mid = (sd.matches ?? [])[0]?.id; expect(mid).toBeTruthy(); track(mid, C.t);
   // start is blocked until the player accepts: shows who we wait for
   await c.goto(`/match/${mid}`); await expect(c.getByTestId('hub-start-disabled')).toBeVisible({ timeout: 15000 }); await expect(c.getByTestId('waiting-for')).toContainText(M1.first);
-  const early = await fetch(`${process.env.KV_API ?? 'http://localhost:3200/v1'}/matches/${mid}/start`, { method: 'POST', headers: { authorization: `Bearer ${C.t.accessToken}` } }); expect(early.status).toBe(409);
+  const early = await fetch(`${process.env.WHISTLEUP_API ?? 'http://localhost:3200/v1'}/matches/${mid}/start`, { method: 'POST', headers: { authorization: `Bearer ${C.t.accessToken}` } }); expect(early.status).toBe(409);
   // accept, then score and finish; both sides confirm
   await call(M1.t, 'POST', `/matches/${mid}/invites/accept`, {});
   await c.reload(); await expect(c.getByTestId('hub-primary')).toBeVisible({ timeout: 15000 });

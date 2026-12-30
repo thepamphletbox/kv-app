@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { errorMessage } from '@kv/i18n';
-import { ApiError, type Schemas } from '@kv/api-client';
-import { BottomSheet, Button, Chip, Field, SegmentedControl, Text, toast, sportIcon } from '@kv/ui';
-import { colors } from '@kv/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { ApiError, type Schemas } from '@whistleup/api-client';
+import { BottomSheet, Button, Chip, Field, SegmentedControl, Text, toast, sportIcon } from '@whistleup/ui';
+import { colors } from '@whistleup/theme';
 import { TimeField } from '../../components/TimeField';
 import { useCreateSlots, useTimeOff } from '../../api/schedule';
 import { errorCode } from '../../lib/api';

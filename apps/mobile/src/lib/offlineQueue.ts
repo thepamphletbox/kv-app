@@ -1,5 +1,5 @@
 export type QueuedAttendance = { key: string; sessionId: string; entries: { playerId: string; status: 'PRESENT' | 'ABSENT' | 'EXCUSED' }[]; at: number };
-const KEY = 'kv.attendance.queue';
+const KEY = 'whistleup.attendance.queue';
 export type Store = { getItem(k: string): Promise<string | null>; setItem(k: string, v: string): Promise<void> };
 // loaded lazily so unit tests (and web SSR) don't need the native module
 const as = () => (require('@react-native-async-storage/async-storage') as { default: Store }).default;

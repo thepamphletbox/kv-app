@@ -1,5 +1,5 @@
 import { View } from 'react-native';
-import { colors } from '@kv/theme';
+import { colors } from '@whistleup/theme';
 import { Card, Pill } from './Card';
 import { Avatar } from './Avatar';
 import { Text } from './Text';

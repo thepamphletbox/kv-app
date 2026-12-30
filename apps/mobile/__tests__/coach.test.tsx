@@ -5,7 +5,7 @@ import { basicsSchema } from '../src/features/coach/StepBasics';
 import { IFSC_RE, UPI_RE } from '../src/features/coach/StepKyc';
 import { buildVenue } from '../app/venues/[venueId]';
 import { missingFromError } from '../src/api/coach';
-import { ApiError } from '@kv/api-client';
+import { ApiError } from '@whistleup/api-client';
 import StatusScreen from '../src/features/coach/Status';
 
 const mockPush = jest.fn();

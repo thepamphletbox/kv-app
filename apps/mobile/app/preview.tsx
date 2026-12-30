@@ -2,11 +2,11 @@
 import { useState } from 'react';
 import { ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { colors } from '@kv/theme';
+import { colors } from '@whistleup/theme';
 import {
   Avatar, BottomNav, BottomSheet, Button, Card, Checkbox, Chip, CoachCard, EmptyState, ErrorState, Field, Pill, Radio, SegmentedControl,
   Skeleton, SkillBar, SportChip, StatTile, Text, toast, Toggle,
-} from '@kv/ui';
+} from '@whistleup/ui';
 
 export default function Preview() {
   const [seg, setSeg] = useState('a'); const [tg, setTg] = useState(true); const [cb, setCb] = useState(true); const [sheet, setSheet] = useState(false);

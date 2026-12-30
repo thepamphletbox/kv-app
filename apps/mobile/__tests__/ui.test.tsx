@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from '@testing-library/react-native';
-import { Button, Chip, Checkbox, SegmentedControl, formatINR, formatIST, initials, SkillBar } from '@kv/ui';
+import { Button, Chip, Checkbox, SegmentedControl, formatINR, formatIST, initials, SkillBar } from '@whistleup/ui';
 
 test('formatINR uses Indian grouping', () => {
   expect(formatINR(14250000)).toBe('₹1,42,500');

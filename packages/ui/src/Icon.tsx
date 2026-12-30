@@ -1,6 +1,6 @@
 import { Home, Search, Calendar, Trophy, User, Users, LayoutGrid, CircleCheck, MapPin, Bell, SlidersHorizontal, ArrowLeft, Share2, Clock, Plus, QrCode, Check, Lock, Eye, TriangleAlert, Info, TrendingUp, CalendarCheck, Medal, Volleyball, Play, UserPlus, ChevronRight, Swords, ShieldCheck, CircleDot, LayoutDashboard, Heart } from 'lucide-react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
-import { colors } from '@kv/theme';
+import { colors } from '@whistleup/theme';
 
 type GlyphProps = { size?: number; color?: string; strokeWidth?: number; fill?: string };
 /** Cricket: bat and ball. */

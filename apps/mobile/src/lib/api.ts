@@ -1,4 +1,4 @@
-import { createApi, ApiError } from '@kv/api-client';
+import { createApi, ApiError } from '@whistleup/api-client';
 import { API_URL, USE_FIXTURES } from './config';
 import { mockFetch } from './mockFetch';
 import { useAuth } from '../store/auth';

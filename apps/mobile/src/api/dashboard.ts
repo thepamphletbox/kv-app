@@ -1,5 +1,5 @@
 import { useInfiniteQuery, useQuery } from '@tanstack/react-query';
-import { unwrap, type Schemas } from '@kv/api-client';
+import { unwrap, type Schemas } from '@whistleup/api-client';
 import { api } from '../lib/api';
 
 export const useCoachDashboard = (sportCode?: string) => useQuery({ queryKey: ['coach', 'dashboard', sportCode ?? null], queryFn: async () => unwrap(await api.GET('/coach/dashboard', { params: { query: { sportCode: sportCode as never } } })), refetchInterval: 60_000 });

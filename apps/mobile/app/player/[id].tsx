@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { useLocalSearchParams } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { Button, Text, toast } from '@kv/ui';
+import { Button, Text, toast } from '@whistleup/ui';
 import { useCareer, useFollowUser } from '../../src/api/matches';
 import { useMe } from '../../src/api/hooks';
 import { useFollows } from '../../src/api/playSessions';
-import { errorMessage } from '@kv/i18n';
+import { errorMessage } from '@whistleup/i18n';
 import { errorCode } from '../../src/lib/api';
 import { Screen } from '../../src/components/Screen';
 import { PlayHeader } from '../../src/features/play/Header';

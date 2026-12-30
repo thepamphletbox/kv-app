@@ -1,6 +1,6 @@
 import { Pressable, View } from 'react-native';
-import { colors, radius } from '@kv/theme';
-import { Text } from '@kv/ui';
+import { colors, radius } from '@whistleup/theme';
+import { Text } from '@whistleup/ui';
 import { addMinutes } from '../lib/time';
 
 /** Accessible time picker: HH:MM with 15-minute steppers (no native picker dependency). */

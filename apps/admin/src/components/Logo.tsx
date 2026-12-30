@@ -1,7 +1,7 @@
-/** Whistle-Up mark (D-75): whistle + upward arrow, from brand tokens. */
+/** WhistleUp mark (D-75): whistle + upward arrow, from brand tokens. */
 export function Logo({ size = 32, bare = false }: { size?: number; bare?: boolean }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 64 64" role="img" aria-label="Whistle-Up">
+    <svg width={size} height={size} viewBox="0 0 64 64" role="img" aria-label="WhistleUp">
       <defs><linearGradient id="wu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#1747D1" /><stop offset="1" stopColor="#0B1F3A" /></linearGradient></defs>
       {bare ? null : <rect width="64" height="64" rx="16" fill="url(#wu)" />}
       <path d="M8.5 36.5 L35 32 V48 L8.5 44.5 Z" fill="#fff" stroke="#fff" strokeWidth="3" strokeLinejoin="round" />

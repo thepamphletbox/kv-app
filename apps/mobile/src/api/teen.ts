@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { unwrap, type Schemas } from '@kv/api-client';
+import { unwrap, type Schemas } from '@whistleup/api-client';
 import { api } from '../lib/api';
 import { useAuth } from '../store/auth';
 import { useMe } from './hooks';

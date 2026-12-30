@@ -1,7 +1,7 @@
 import { useId, type ReactNode } from 'react';
 import { StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 import Svg, { Defs, LinearGradient, Rect, Stop, Circle } from 'react-native-svg';
-import { colors } from '@kv/theme';
+import { colors } from '@whistleup/theme';
 
 /** Brand gradient surface (primary to navy) with soft decorative rings. */
 export function GradientBox({ children, style, radius = 24, testID }: { children: ReactNode; style?: StyleProp<ViewStyle>; radius?: number; testID?: string }) {

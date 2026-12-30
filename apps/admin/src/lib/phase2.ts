@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 type Cat = Schemas['MatchCategory']; type BCat = Exclude<Cat, 'TEAM'>; type Status = Schemas['CompetitionStatus'];
 export const CATEGORIES: BCat[] = ['SINGLES', 'DOUBLES', 'MIXED_DOUBLES'];

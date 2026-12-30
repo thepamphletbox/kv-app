@@ -1,5 +1,5 @@
 import { Pressable, StyleSheet, View } from 'react-native';
-import { colors, radius, size } from '@kv/theme';
+import { colors, radius, size } from '@whistleup/theme';
 import { Text } from './Text';
 import { Icon, sportIcon, type IconName } from './Icon';
 

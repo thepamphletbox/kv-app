@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSequence, withSpring, withTiming } from 'react-native-reanimated';
-import { colors } from '@kv/theme';
-import { ArrowGlyph, GradientBox, Text, WhistleGlyph } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { ArrowGlyph, GradientBox, Text, WhistleGlyph } from '@whistleup/ui';
 
 let shown = false; // once per cold start
-const WORD = 'Whistle-Up'.split('');
+const WORD = 'WhistleUp'.split('');
 const SIZE = 132;
 
 const skipByEnv = () => process.env.EXPO_PUBLIC_SKIP_INTRO === '1' && !(Platform.OS === 'web' && typeof window !== 'undefined' && window.location.search.includes('intro=1'));
@@ -51,7 +51,7 @@ export function Intro({ onDone }: { onDone: () => void }) {
   if (gone) return null;
   return (
     <Animated.View style={[StyleSheet.absoluteFill, { zIndex: 100 }, fade]} testID="intro">
-      <Pressable style={{ flex: 1 }} onPress={() => finish(true)} accessibilityRole="button" accessibilityLabel="Whistle-Up. Tap to skip.">
+      <Pressable style={{ flex: 1 }} onPress={() => finish(true)} accessibilityRole="button" accessibilityLabel="WhistleUp. Tap to skip.">
         <GradientBox radius={0} style={{ flex: 1, alignItems: 'center', justifyContent: 'center', gap: 22 }}>
           <View style={{ width: SIZE, height: SIZE, alignItems: 'center', justifyContent: 'center' }}>
             {reduce ? null : <><Ring delay={300} /><Ring delay={520} /></>}

@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { Pressable, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { create } from 'zustand';
-import { colors, radius } from '@kv/theme';
+import { colors, radius } from '@whistleup/theme';
 import { Text } from './Text';
 
 type ToastState = { msg: string | null; tone: 'info' | 'error' | 'success'; show(msg: string, tone?: 'info' | 'error' | 'success'): void; hide(): void };

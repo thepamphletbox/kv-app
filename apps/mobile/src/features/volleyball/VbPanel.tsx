@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { BottomSheet, Button, Card, Chip, SegmentedControl, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { BottomSheet, Button, Card, Chip, SegmentedControl, Text } from '@whistleup/ui';
 import { CourtDiagram } from './CourtDiagram';
 import { inChoices, onCourtOf, outChoices, subBody, subsLeft, timeoutLimit, timeoutsUsed, timeoutState, type SubKind, type VbLive, type VbSlot } from './scoring';
 

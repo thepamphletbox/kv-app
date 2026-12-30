@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { Chip, Text, sportIcon } from '@kv/ui';
+import { Chip, Text, sportIcon } from '@whistleup/ui';
 import { sportLabel } from '../../lib/sport';
 import { defaultScoringSport, mineFirst, mySportOrder, scoringSports } from './scoringSports';
 

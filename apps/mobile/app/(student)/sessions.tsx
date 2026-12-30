@@ -3,12 +3,12 @@ import { FlatList, Linking, Pressable, RefreshControl, ScrollView, View } from '
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { colors } from '@kv/theme';
+import { colors } from '@whistleup/theme';
 import { useIsTeen } from '../../src/api/teen';
 
-import { errorMessage } from '@kv/i18n';
-import type { Schemas } from '@kv/api-client';
-import { BottomSheet, Button, Card, Chip, EmptyState, ErrorState, formatINR, Pill, SegmentedControl, Skeleton, Text, toast } from '@kv/ui';
+import { errorMessage } from '@whistleup/i18n';
+import type { Schemas } from '@whistleup/api-client';
+import { BottomSheet, Button, Card, Chip, EmptyState, ErrorState, formatINR, Pill, SegmentedControl, Skeleton, Text, toast } from '@whistleup/ui';
 import { useMySessions } from '../../src/api/sessions';
 import { resolveInvoiceUrl, useCancelAutopay, useCancelBooking, useMyEnrolments, useMyPayments } from '../../src/api/payments';
 import { usePlayers } from '../../src/api/family';

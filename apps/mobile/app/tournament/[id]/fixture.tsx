@@ -1,11 +1,11 @@
 import { useRef, useState, type ComponentRef } from 'react';
 import { ScrollView, View, useWindowDimensions } from 'react-native';
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import { Card, Chip, EmptyState, ErrorState, Icon, Pill, Skeleton, Text, RankBadge, SectionTitle } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { Card, Chip, EmptyState, ErrorState, Icon, Pill, Skeleton, Text, RankBadge, SectionTitle } from '@whistleup/ui';
 import { Screen } from '../../../src/components/Screen';
 import { PlayHeader } from '../../../src/features/play/Header';
 import { sideLabel, statusTone, type Category, type Match } from '../../../src/features/play/util';

@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 export type ReviewAction = 'PUBLISHED' | 'HIDDEN';
 /** Hiding a review needs a note (audit trail); republishing doesn't. */

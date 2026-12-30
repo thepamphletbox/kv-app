@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import type { Schemas } from '@kv/api-client';
-import { BottomSheet, Button, ErrorState, Field, formatINR, Skeleton, Text, toast } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import type { Schemas } from '@whistleup/api-client';
+import { BottomSheet, Button, ErrorState, Field, formatINR, Skeleton, Text, toast } from '@whistleup/ui';
 import { useRefundQuote, useRequestRefund } from '../../api/payments';
 import { errorCode } from '../../lib/api';
 import { refundOutcome } from './util';

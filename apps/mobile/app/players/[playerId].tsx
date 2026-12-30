@@ -1,7 +1,7 @@
 import { Pressable, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { Icon, Text } from '@kv/ui';
+import { Icon, Text } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { PlayerProfile } from '../../src/features/player/PlayerProfile';
 

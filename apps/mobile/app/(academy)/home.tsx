@@ -1,9 +1,9 @@
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import { Avatar, Card, ErrorState, GradientBox, LogoMark, Skeleton, StatTile, Text, formatINR } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { Avatar, Card, ErrorState, GradientBox, LogoMark, Skeleton, StatTile, Text, formatINR } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { CreateAcademy, coachNet, AcademyLists, EarningsCard, InviteCard, useAcademyView } from '../../src/features/academy/AcademyParts';
 import { errorCode } from '../../src/lib/api';
@@ -15,7 +15,7 @@ export default function AcademyHome() {
     <Screen onRefresh={() => { void a.refetch(); void e.refetch(); }} refreshing={a.isRefetching}>
       <GradientBox style={{ padding: 14, gap: 8 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}><LogoMark size={32} /><Text weight={800} color="#fff">Whistle-Up</Text></View>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}><LogoMark size={32} /><Text weight={800} color="#fff">WhistleUp</Text></View>
           <Avatar name={me.data?.name ?? ''} uri={me.data?.avatarUrl} />
         </View>
         <Text size={24} weight={800} color="#fff" testID="academy-name">{ac?.name ?? t('acad.title')}</Text>

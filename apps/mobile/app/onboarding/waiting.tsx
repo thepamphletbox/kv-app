@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import { Button, Card, Field, Text, toast } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { Button, Card, Field, Text, toast } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { useLogout, useMe } from '../../src/api/hooks';
 import { useParentInvite, type TeenMe } from '../../src/api/teen';

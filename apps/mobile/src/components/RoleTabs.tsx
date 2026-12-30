@@ -1,8 +1,8 @@
 import { Redirect, Tabs, router, useSegments } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { BottomNav, type IconName } from '@kv/ui';
-import type { Schemas } from '@kv/api-client';
+import { BottomNav, type IconName } from '@whistleup/ui';
+import type { Schemas } from '@whistleup/api-client';
 import { useMe } from '../api/hooks';
 import { useAuth } from '../store/auth';
 

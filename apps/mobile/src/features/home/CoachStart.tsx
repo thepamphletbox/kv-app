@@ -1,9 +1,9 @@
 import { Pressable, View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Card, CoachCard, Icon, Text } from '@kv/ui';
-import type { Schemas } from '@kv/api-client';
+import { colors } from '@whistleup/theme';
+import { Card, CoachCard, Icon, Text } from '@whistleup/ui';
+import type { Schemas } from '@whistleup/api-client';
 import { SectionHead } from './HomeSections';
 import { startState } from './startState';
 

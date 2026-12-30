@@ -1,7 +1,7 @@
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { router } from 'expo-router';
-import { Button, Skeleton, Text } from '@kv/ui';
+import { Button, Skeleton, Text } from '@whistleup/ui';
 import { GiveLogin } from '../../src/features/family/GiveLogin';
 import { useIsTeen } from '../../src/api/teen';
 import { Screen } from '../../src/components/Screen';

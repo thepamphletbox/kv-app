@@ -6,7 +6,7 @@ import { StatusBar } from 'expo-status-bar';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { I18nextProvider } from 'react-i18next';
-import { ToastHost } from '@kv/ui';
+import { ToastHost } from '@whistleup/ui';
 import { fontMap } from '../src/lib/fonts';
 import { setupI18n } from '../src/lib/i18n';
 import { useAuth } from '../src/store/auth';

@@ -1,6 +1,6 @@
 import { forwardRef, useState, type ComponentRef } from 'react';
 import { Pressable, StyleSheet, TextInput, View, type TextInputProps } from 'react-native';
-import { colors, radius, fonts } from '@kv/theme';
+import { colors, radius, fonts } from '@whistleup/theme';
 import { Text } from './Text';
 import { Icon } from './Icon';
 

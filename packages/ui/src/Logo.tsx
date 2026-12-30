@@ -1,12 +1,12 @@
 import { useId } from 'react';
 import Svg, { Circle, Defs, LinearGradient, Path, Rect, Stop } from 'react-native-svg';
-import { colors } from '@kv/theme';
+import { colors } from '@whistleup/theme';
 
-/** Whistle-Up mark: a whistle with an upward arrow (D-75). Built from theme tokens. `bare` drops the tile for use on dark surfaces. */
+/** WhistleUp mark: a whistle with an upward arrow (D-75). Built from theme tokens. `bare` drops the tile for use on dark surfaces. */
 export function LogoMark({ size = 40, bare = false }: { size?: number; bare?: boolean }) {
   const gid = `wu${useId().replace(/[^a-zA-Z0-9]/g, '')}`;
   return (
-    <Svg width={size} height={size} viewBox="0 0 64 64" accessibilityRole="image" accessibilityLabel="Whistle-Up">
+    <Svg width={size} height={size} viewBox="0 0 64 64" accessibilityRole="image" accessibilityLabel="WhistleUp">
       <Defs><LinearGradient id={gid} x1="0" y1="0" x2="1" y2="1"><Stop offset="0" stopColor={colors.primary} /><Stop offset="1" stopColor={colors.navy} /></LinearGradient></Defs>
       {bare ? null : <Rect width={64} height={64} rx={16} fill={`url(#${gid})`} />}
       <Path d="M8.5 36.5 L35 32 V48 L8.5 44.5 Z" fill="#fff" stroke="#fff" strokeWidth={3} strokeLinejoin="round" />

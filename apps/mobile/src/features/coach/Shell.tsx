@@ -2,8 +2,8 @@ import type { ReactNode } from 'react';
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Button, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Button, Text } from '@whistleup/ui';
 import { Screen } from '../../components/Screen';
 
 /** S12 wizard chrome: 5-segment progress (as S02/S06), title, completeness, Save & exit + Next. */

@@ -1,10 +1,10 @@
 import { Pressable, View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import { Button, Card, EmptyState, ErrorState, Icon, Skeleton, Text, toast } from '@kv/ui';
-import type { Schemas } from '@kv/api-client';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import { Button, Card, EmptyState, ErrorState, Icon, Skeleton, Text, toast } from '@whistleup/ui';
+import type { Schemas } from '@whistleup/api-client';
 import { Screen } from '../src/components/Screen';
 import { useNotifications, useReadAll } from '../src/api/notifications';
 import { routeForDeepLink } from '../src/lib/deepLink';

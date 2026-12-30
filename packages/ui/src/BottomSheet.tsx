@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Modal, Pressable, ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { colors, radius } from '@kv/theme';
+import { colors, radius } from '@whistleup/theme';
 import { Text } from './Text';
 
 export function BottomSheet({ visible, onClose, title, children, closeLabel = 'Close' }: { visible: boolean; onClose: () => void; title?: string; children: ReactNode; closeLabel?: string }) {

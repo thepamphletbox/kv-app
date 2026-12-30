@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { BottomSheet, Button, Card, EmptyState, Field, SegmentedControl, Skeleton, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { BottomSheet, Button, Card, EmptyState, Field, SegmentedControl, Skeleton, Text } from '@whistleup/ui';
 import { useTeams } from '../../api/teams';
 import { startersOf, teamLine, type Team } from './teams';
 

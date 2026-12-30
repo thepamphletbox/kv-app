@@ -1,4 +1,4 @@
-import { createApi } from '@kv/api-client';
+import { createApi } from '@whistleup/api-client';
 
 const res = (status: number, body?: unknown) => new Response(body === undefined ? null : JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
 

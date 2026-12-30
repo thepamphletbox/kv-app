@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
-import { unwrap } from '@kv/api-client';
+import { unwrap } from '@whistleup/api-client';
 import { api } from '../lib/api';
 
 /** Volleyball awards (D-186, V5). Shapes assumed until the yaml carries them (VB-BE-23); every field is optional-safe. */

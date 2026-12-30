@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Skeleton, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Skeleton, Text } from '@whistleup/ui';
 import { Screen } from '../../src/components/Screen';
 import { CoachRow, coachNet, CreateAcademy, InviteCard, useAcademyView } from '../../src/features/academy/AcademyParts';
 

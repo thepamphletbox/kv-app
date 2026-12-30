@@ -1,10 +1,10 @@
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { errorMessage } from '@kv/i18n';
-import type { Schemas } from '@kv/api-client';
-import { Button, Card, EmptyState, ErrorState, Icon, Skeleton, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { errorMessage } from '@whistleup/i18n';
+import type { Schemas } from '@whistleup/api-client';
+import { Button, Card, EmptyState, ErrorState, Icon, Skeleton, Text } from '@whistleup/ui';
 import { useCoachVenues } from '../../api/coach';
 import { errorCode } from '../../lib/api';
 import { WizardShell } from './Shell';

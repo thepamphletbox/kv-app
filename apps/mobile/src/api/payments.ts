@@ -1,6 +1,6 @@
 import { useInfiniteQuery, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { track } from '../lib/analytics';
-import { unwrap, type Schemas } from '@kv/api-client';
+import { unwrap, type Schemas } from '@whistleup/api-client';
 import { api } from '../lib/api';
 import { API_URL } from '../lib/config';
 import { uuid } from '../lib/time';

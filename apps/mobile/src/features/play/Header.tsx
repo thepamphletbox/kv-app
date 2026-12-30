@@ -2,7 +2,7 @@ import { Pressable, View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import type { ReactNode } from 'react';
-import { Icon, Text } from '@kv/ui';
+import { Icon, Text } from '@whistleup/ui';
 
 export function PlayHeader({ title, right }: { title: string; right?: ReactNode }) {
   const { t } = useTranslation();

@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 export type PickedRole = 'STUDENT' | 'PARENT' | 'COACH' | 'ACADEMY_ADMIN';
 type S = {

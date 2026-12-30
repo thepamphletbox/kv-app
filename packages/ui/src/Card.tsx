@@ -1,5 +1,5 @@
 import { Pressable, StyleSheet, View, type ViewProps, type ViewStyle } from 'react-native';
-import { colors, radius, space, fontSize } from '@kv/theme';
+import { colors, radius, space, fontSize } from '@whistleup/theme';
 import { Text } from './Text';
 
 export function Card({ style, onPress, accessibilityLabel, ...rest }: ViewProps & { onPress?: () => void }) {

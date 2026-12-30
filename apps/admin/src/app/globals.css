@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Tokens from spec/design/design-tokens.json (via @kv/theme). Single place for colour values. */
+/* Tokens from spec/design/design-tokens.json (via @whistleup/theme). Single place for colour values. */
 @theme {
   --color-primary: #1747D1; --color-primary-soft: #E8EEFD; --color-navy: #0B1F3A;
   --color-accent: #FF7A1A; --color-accent-soft: #FFF1E6;

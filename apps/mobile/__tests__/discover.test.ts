@@ -62,10 +62,10 @@ describe('add child', () => {
 });
 describe('deep links + inbox', () => {
   it('routes known links and rejects unknown ones', () => {
-    expect(routeForDeepLink('khelveer://coaches/abc-1')).toBe('/coaches/abc-1');
-    expect(routeForDeepLink('khelveer://coaches/abc-1/trial')).toBe('/coaches/abc-1/trial');
-    expect(routeForDeepLink('khelveer://sessions/123')).toBe('/sessions');
-    expect(routeForDeepLink('https://evil.example')).toBeNull(); expect(routeForDeepLink('khelveer://nope/1')).toBeNull(); expect(routeForDeepLink(null)).toBeNull();
+    expect(routeForDeepLink('whistleup://coaches/abc-1')).toBe('/coaches/abc-1');
+    expect(routeForDeepLink('whistleup://coaches/abc-1/trial')).toBe('/coaches/abc-1/trial');
+    expect(routeForDeepLink('whistleup://sessions/123')).toBe('/sessions');
+    expect(routeForDeepLink('https://evil.example')).toBeNull(); expect(routeForDeepLink('whistleup://nope/1')).toBeNull(); expect(routeForDeepLink(null)).toBeNull();
   });
   it('groups Today / Earlier', () => {
     const g = groupNotifications([{ id: '1', createdAt: '2026-12-02T05:00:00Z' }, { id: '2', createdAt: '2026-11-30T05:00:00Z' }] as never, '2026-12-02');

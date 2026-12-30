@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import type { Schemas } from '@kv/api-client';
-import { BottomSheet, Button, Chip, Field, Text, Toggle } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import type { Schemas } from '@whistleup/api-client';
+import { BottomSheet, Button, Chip, Field, Text, Toggle } from '@whistleup/ui';
 import { defaultFilters, type SearchFilters } from '../../api/discovery';
 
 const Row = ({ children }: { children: React.ReactNode }) => <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{children}</View>;

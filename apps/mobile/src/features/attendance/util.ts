@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 export type Status = 'PRESENT' | 'ABSENT' | 'EXCUSED';
 export type Entry = NonNullable<Schemas['Roster']['entries']>[number];
@@ -16,6 +16,6 @@ export function counts(roster: Entry[], edits: Record<string, Status>) {
 export const sortRoster = (r: Entry[]) => [...r].sort((a, b) => Number(!!b.isTrial) - Number(!!a.isTrial));
 /** QR payload scanned by the student app: just the opaque token plus session id (token is bound to the session server-side). */
 export const qrPayload = (token: string) => `whistleup://checkin/${token}`;
-export function parseQr(data: string): string | null { const m = /^(?:(?:khelveer|whistleup):\/\/checkin\/)?([\w.\-~]{8,512})$/.exec(data.trim()); return m ? m[1] : null; }
+export function parseQr(data: string): string | null { const m = /^(?:whistleup:\/\/checkin\/)?([\w.\-~]{8,512})$/.exec(data.trim()); return m ? m[1] : null; }
 /** Seconds until the next token refresh (poll a little before expiry, minimum 5 s). */
 export const refreshInMs = (expiresAt: string, now = Date.now()) => Math.max(5000, new Date(expiresAt).getTime() - now - 5000);

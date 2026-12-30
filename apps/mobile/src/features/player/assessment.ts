@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 export type SkillDef = { code: string; label: string; custom?: boolean };
 export const MIN = 1; export const MAX = 10; export const NOTE_MAX = 300;

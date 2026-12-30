@@ -5,11 +5,11 @@ import { useStartThread } from '../../../src/api/chat';
 import { ReportSheet, type ReportTarget } from '../../../src/features/reviews/ReportSheet';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
+import { colors } from '@whistleup/theme';
 import { useIsTeen } from '../../../src/api/teen';
 
-import { errorMessage } from '@kv/i18n';
-import { Avatar, Button, Card, EmptyState, ErrorState, formatINR, Icon, Pill, Skeleton, StatTile, Text, toast } from '@kv/ui';
+import { errorMessage } from '@whistleup/i18n';
+import { Avatar, Button, Card, EmptyState, ErrorState, formatINR, Icon, Pill, Skeleton, StatTile, Text, toast } from '@whistleup/ui';
 import { Screen } from '../../../src/components/Screen';
 import { useCoachPublic, useCoachReviews, usePublicBatches, useToggleFavourite } from '../../../src/api/discovery';
 import { enrolTarget, feeUnitKey, seatsTone } from '../../../src/features/discover/coachProfile';

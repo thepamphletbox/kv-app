@@ -1,8 +1,8 @@
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Button, Card, Pill, Skeleton, StatTile, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Button, Card, Pill, Skeleton, StatTile, Text } from '@whistleup/ui';
 import { useCareer, useForm, useH2H } from '../../api/matches';
 import { toCounts } from '../../api/awards';
 import { AwardBadges } from '../volleyball/Awards';

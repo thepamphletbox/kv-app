@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { AccessibilityInfo, Animated, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Avatar, Card, Icon, Text, sportIcon, type IconName } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Avatar, Card, Icon, Text, sportIcon, type IconName } from '@whistleup/ui';
 import { sportColor, sportLabel } from '../../lib/sport';
 import { cardMeta, cardRows, cardVenue, liveContext, type Match } from './util';
 

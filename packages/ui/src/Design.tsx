@@ -1,5 +1,5 @@
 import { Pressable, View, type ViewStyle } from 'react-native';
-import { colors, radius } from '@kv/theme';
+import { colors, radius } from '@whistleup/theme';
 import Svg, { Circle, Path } from 'react-native-svg';
 import { Text } from './Text';
 import { Icon, type IconName } from './Icon';

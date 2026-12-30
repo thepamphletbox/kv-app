@@ -10,12 +10,12 @@ const DIR = 'shots/ui-gaps';
 const snap = async (p: Page, n: string, full = true) => { await p.waitForTimeout(2500); await p.screenshot({ path: `${DIR}/${PHASE}-${n}.png`, fullPage: full }); };
 async function mobileAt(browser: Browser, phone: string, path: string, width = 375, height = 812) {
   const t = await tk(phone); const ctx = await browser.newContext({ baseURL: MOBILE_URL, viewport: { width, height } });
-  await ctx.addInitScript((x) => localStorage.setItem('kv.tokens', JSON.stringify(x)), t);
+  await ctx.addInitScript((x) => localStorage.setItem('whistleup.tokens', JSON.stringify(x)), t);
   const p = await ctx.newPage(); await p.goto(path); await p.waitForTimeout(1500); return p;
 }
 async function adminAt(browser: Browser, phone: string, path: string) {
   const t = await tk(phone); const ctx = await browser.newContext({ baseURL: ADMIN_URL, viewport: { width: 1440, height: 900 } });
-  await ctx.addInitScript((x) => localStorage.setItem('kv.admin.tokens', JSON.stringify(x)), t);
+  await ctx.addInitScript((x) => localStorage.setItem('whistleup.admin.tokens', JSON.stringify(x)), t);
   const p = await ctx.newPage(); await p.goto(path); await p.waitForTimeout(2000); return p;
 }
 async function knockout(): Promise<string | undefined> {

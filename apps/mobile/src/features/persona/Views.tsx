@@ -1,9 +1,9 @@
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { sportIcon, Button, Card, Chip, HeroCard, Pill, ScoreTable, SegmentedControl, Text } from '@kv/ui';
-import type { Schemas } from '@kv/api-client';
+import { colors } from '@whistleup/theme';
+import { sportIcon, Button, Card, Chip, HeroCard, Pill, ScoreTable, SegmentedControl, Text } from '@whistleup/ui';
+import type { Schemas } from '@whistleup/api-client';
 import { cardRows, cardVenue, gamesLabel, liveContext, sideName } from '../play/util';
 import { LiveDot } from '../play/MatchScoreCard';
 import type { View as HomeView } from './persona';

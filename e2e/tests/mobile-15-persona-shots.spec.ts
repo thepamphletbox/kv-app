@@ -9,7 +9,7 @@ async function tab(page: Page, name: string) { await page.getByRole('tab', { nam
 for (const [who, phone] of people) {
   test(`persona ${who}`, async ({ page }) => {
     const tk = await tokensFor(phone);
-    await page.addInitScript((t) => localStorage.setItem('kv.tokens', JSON.stringify(t)), tk);
+    await page.addInitScript((t) => localStorage.setItem('whistleup.tokens', JSON.stringify(t)), tk);
     await page.goto('/home'); await page.waitForTimeout(3000);
     await page.screenshot({ path: `${OUT}/p2-persona-${who}-home.png`, fullPage: true });
     if (who === 'both') {

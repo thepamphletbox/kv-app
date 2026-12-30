@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 export type Match = Schemas['Match'];
 export type Slot = Schemas['MatchSlot'];
@@ -100,7 +100,7 @@ export function buildCreate(f: { sportCode: string; category: Category; format: 
   }) };
 }
 
-export const inviteShareText = (url: string, who: string) => `${who} invited you to a match on Whistle-Up. Join and accept: ${url}`;
+export const inviteShareText = (url: string, who: string) => `${who} invited you to a match on WhistleUp. Join and accept: ${url}`;
 
 /** Home: submitted matches waiting for me. */
 export const awaitingMe = (items?: Match[]): Match[] => (items ?? []).filter((m) => m.status === 'SUBMITTED' && m.me?.needsMyAction);

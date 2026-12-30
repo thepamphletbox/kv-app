@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 import { inr } from './refunds';
 
 export type Payout = Schemas['Payout'];

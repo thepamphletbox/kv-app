@@ -1,8 +1,8 @@
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { colors } from '@kv/theme';
-import { Card, Pill, Text } from '@kv/ui';
+import { colors } from '@whistleup/theme';
+import { Card, Pill, Text } from '@whistleup/ui';
 import { AWARD_GLYPH, countLabel, sortAwards, useHighlights, type AwardCount, type Highlight, type MatchAward } from '../../api/awards';
 
 /** Match summary strip: awards of a DETAILED match, or the Quick-mode hint from the API (D-165). */

@@ -1,8 +1,8 @@
 import { useRef, type ComponentRef } from 'react';
 import { Pressable, TextInput, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { colors, fonts, radius } from '@kv/theme';
-import { Text } from '@kv/ui';
+import { colors, fonts, radius } from '@whistleup/theme';
+import { Text } from '@whistleup/ui';
 
 /** 6 visual boxes over one hidden input so iOS/Android one-time-code autofill and SMS paste work. */
 export function OtpInput({ value, onChange, error, length = 6, autoFocus }: { value: string; onChange: (v: string) => void; error?: boolean; length?: number; autoFocus?: boolean }) {

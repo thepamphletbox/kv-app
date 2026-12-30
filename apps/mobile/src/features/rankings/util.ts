@@ -1,4 +1,4 @@
-import type { Schemas } from '@kv/api-client';
+import type { Schemas } from '@whistleup/api-client';
 
 /** PROGRESS = coach-assessment leaderboard; PLAYER = match-based, coming soon (no query). */
 export type LbType = 'COACH' | 'PROGRESS' | 'PLAYER' | 'ACADEMY'; export type Scope = 'CITY' | 'STATE' | 'INDIA';

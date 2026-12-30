@@ -54,7 +54,7 @@ export async function adminTokens(): Promise<{ accessToken: string; refreshToken
 /** Seed the admin console's localStorage session before navigation */
 export async function loginAdminVia(page: Page) {
   const t = await adminTokens();
-  await page.addInitScript((tk) => localStorage.setItem('kv.admin.tokens', JSON.stringify({ accessToken: tk.accessToken, refreshToken: tk.refreshToken })), t);
+  await page.addInitScript((tk) => localStorage.setItem('whistleup.admin.tokens', JSON.stringify({ accessToken: tk.accessToken, refreshToken: tk.refreshToken })), t);
 }
 
 /** Onboarding "Where do you play?" step: choose Kochi manually if it is shown (new users only). */
